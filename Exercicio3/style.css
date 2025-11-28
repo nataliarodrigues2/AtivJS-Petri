@@ -1,0 +1,71 @@
+/* restaurante JS - estilo clássico */
+
+body {
+    background-color: #FFF8E1;
+    color: #3E2723;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    background-color: #8B0000;
+    color: #FFF8E1;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    /* sombra de leve em volta */
+}
+
+p {
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+input[type="number"],
+input[type="text"] {
+    padding: 10px;
+    border: 1px solid #D7CCC8;
+    border-radius: 8px;
+    width: 20%;
+}
+
+input:focus {
+    border-color: #8B0000;
+    box-shadow: 0 0 6px rgba(139, 0, 0, 0.4);
+}
+
+input[type="button"] {
+    background-color: #8B0000;
+    color: #FFF8E1;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+input[type="button"]:hover {
+    background-color: #A32D2D;
+}
+
+#resposta {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#descricao {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #5D4037;
+    padding-top: 10px;
+}
+
+.img {
+    width: 170px;
+    margin-bottom: 15px;
+    border-radius: 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}

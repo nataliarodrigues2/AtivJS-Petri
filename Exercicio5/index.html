@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title> | Lan House - JS | </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="assets5/icone.png" alt="lan house" class="icone">
+
+    <h1> | Lan House - JS | </h1>
+    <h2> 📍 Aeroporto de Brasília 📍 </h2>
+
+    <br>
+
+    <p>
+        Valor por 15 minutos de uso: <input type="number" id="valor15">
+    </p>
+
+    <p>
+        Tempo de uso do cliente (min): <input type="number" id="tempo">
+    </p>
+
+    <p>
+        <input type="button" value="Calcular Valor a Pagar" onclick="calcularValor()">
+    </p>
+
+    <p id="resposta"></p>
+
+    <div class="painel">
+        <img src="assets5/horarios.png" class="img" alt="horarios">
+        <div class="loading"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <p id="descricao">| Este programa permite inserir o valor cobrado por 15 minutos de uso de um computador e o tempo
+        total de uso de um cliente em minutos, exibindo automaticamente o valor total a ser pago, considerando que
+        frações de 15 minutos são cobradas integralmente.</p>
+
+</body>
+
+</html>

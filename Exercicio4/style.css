@@ -1,0 +1,105 @@
+/* farmácia JS - estilo limpo e leve */
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background-color: #F7FDFB;
+    color: #2E4053;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #2C7DA0;
+    font-size: 2;
+    letter-spacing: 1px;
+}
+
+p {
+    font-size: 17px;
+    margin: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 220px;
+    padding: 10px;
+    border: 1.5px solid #A8DADC;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #FFFFFF;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #2C7DA0;
+    box-shadow: 0 0 5px #A8DADC;
+}
+
+input[type="button"] {
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #43AA8B;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input[type="button"]:hover {
+    background-color: #2C7DA0;
+    transform: scale(1.05);
+}
+
+#resposta {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+    background-color: #D8F3DC;
+    color: #1B4332;
+    border: 1.5px solid #95D5B2;
+}
+
+#descricao {
+    margin-top: 50px;
+    font-size: 15px;
+    color: #4A4A4A;
+    line-height: 1.6;
+    max-width: 800px;
+    text-align: center;
+    padding: 12px 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.icone {
+    width: 90px;
+    height: auto;
+    margin: 0 auto 10px auto;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.15));
+    /* sombra */
+}
+
+section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+figure {
+    display: inline-block;
+    margin: 15px;
+    text-align: center;
+}
+
+figure img {
+    width: 300px;
+    border-radius: 10px;
+    border: 2px solid #337B66;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #333;
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title> | Farmácia - JS | </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="assets4/cruz-vermelha.png" alt="símbolo saúde" class="icone">
+    <h1> | Farmácia - JS | </h1>
+
+    <p>
+        Medicamento: <input type="text" id="medicamento">
+    </p>
+
+    <p>
+        Preço R$: <input type="number" id="preco">
+    </p>
+
+    <p>
+        <input type="button" value="Mostrar Promoção" onclick="mostrarPromocao()">
+    </p>
+
+    <p id="resposta"></p>
+
+    <section>
+        <!-- usei uma tag nova: agrupa conteúdo visual + legenda opcional --> <!-- tag figure -->
+        <h2>💊 Produtos em Alta 💊</h2>
+
+        <figure>
+            <img src="assets4/paracetamol.png" alt="Paracetamol">
+            <figcaption>Paracetamol 750mg — <strong>R$ 12,85</strong></figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets4/vitaminac.png" alt="Vitamina C">
+            <figcaption>Vitamina C 1g — <strong>R$ 18,70</strong></figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets4/dipirona.png" alt="Dipirona">
+            <figcaption>Dipirona 1g — <strong>R$ 9,30</strong></figcaption>
+        </figure>
+
+        <figure>
+            <img src="assets4/cimegripe.png" alt="Cimegripe">
+            <figcaption>Cimegripe — <strong>R$ 15,99</strong></figcaption>
+        </figure>
+    </section>
+
+    <script src="script.js"></script>
+
+    <p id="descricao">| Este programa permite inserir o nome e o preço de um medicamento, exibindo automaticamente o
+        valor promocional para a compra de duas unidades, com desconto equivalente aos centavos do total.</p>
+
+</body>
+
+</html>

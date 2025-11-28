@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title> | Supermercado - JS | </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="assets6/mercado.png" alt="ícone mercado" class="icone">
+    <h1> | Supermercado - JS | </h1>
+
+    <p>
+        Produto: <input type="text" id="produto">
+    </p>
+
+    <p>
+        Preço R$: <input type="number" id="preco">
+    </p>
+
+    <p>
+        <input type="button" value="Ver Promoção" onclick="verPromocao()">
+    </p>
+
+    <br>
+    <p id="resposta"></p>
+    <br>
+
+    <h2> 🫧 Itens de Higiene </h2>
+    <ul>
+        <li>| 🧼 Sabonete — R$ 3,50 |</li>
+        <li>| 🧴 Shampoo — R$ 12,90 |</li>
+        <li>| 🪥 Pasta de dente — R$ 5,20 |</li>
+    </ul>
+
+    <h2>🫙 Alimentos Secos </h2>
+    <ul>
+        <li>| 🫘 Feijão — R$ 6,20 |</li>
+        <li>| 🍚 Arroz — R$ 5,89 |</li>
+        <li>| 🍝 Macarrão — R$ 4,50 |</li>
+    </ul>
+
+    <h2> 🥗 Frutas </h2>
+    <ul>
+        <li>| 🍎 Maçã — R$ 4,99/kg |</li>
+        <li>| 🍌 Banana — R$ 3,79/kg |</li>
+        <li>| 🍇 Uva — R$ 9,50/kg |</li>
+    </ul>
+
+    <script src="script.js"></script>
+
+    <p id="descricao">| Este programa permite inserir a descrição e o preço de um produto, exibindo automaticamente o
+        valor promocional na compra de três unidades, com destaque para o desconto aplicado no terceiro item, ideal para
+        produtos do setor de higiene.</p>
+
+</body>
+
+</html>

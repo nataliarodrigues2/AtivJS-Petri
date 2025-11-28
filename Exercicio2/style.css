@@ -1,0 +1,100 @@
+/* revenda de veículos JS - estilo automotivo */
+
+body {
+    background-color: #E5E7EB;
+    color: #1F2937;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    background-color: #000000;
+    color: #D4AF37;
+    padding: 20px;
+    font-size: 26px;
+    text-transform: uppercase;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+#obs {
+    color: #B91C1C;
+    font-size: 12px;
+}
+
+input[type="text"],
+input[type="number"] {
+    padding: 8px;
+    border: 1px solid #9CA3AF;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 220px;
+}
+
+/* para dar foco na caixa de texto que está digitando */
+input[type="text"]:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: #B91C1C;
+    box-shadow: 0 0 4px #B91C1C;
+}
+
+input[type="button"] {
+    background-color: #B91C1C;
+    color: #FFF;
+    border: none;
+    font-family: sans-serif;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* aumenta quando passa o mouse em cima */
+input[type="button"]:hover {
+    background-color: #991B1B;
+    /* escurece um pouco */
+    transform: scale(1.05);
+}
+
+#resposta {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #000000;
+    font-weight: bold;
+}
+
+#descricao {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    font-size: 14px;
+}
+
+.img {
+    border-radius: 6px;
+    align-items: center;
+    width: 170x;
+    height: 250px;
+
+}
+
+.img2 {
+    border-radius: 6px;
+    align-items: center;
+    width: 200x;
+    height: 250px;
+
+}
+
+#footer {
+    /* usei o chat pra me ajudar a fazer isso */
+    height: 60px;
+    background: repeating-linear-gradient(45deg,
+            #000 0 20px,
+            #fff 20px 40px);
+}
